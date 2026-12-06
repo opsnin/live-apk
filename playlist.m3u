@@ -135,4 +135,5 @@ https://jhyap-tv.iamzanam.workers.dev/live-manifest.mpd
 
 #EXTINF:-1 tvg-id="Fancode@HD",FanCode FHD
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
-https://np-mc-vod.fancode.com/mumbai/4249677_english_hls_b6a9f2dfa817518_1ta-di_h264/index.m3u8
+https://np-mc-vod.fancode.com/mumbai/4251178_english_hls_6d0e32247a56446_1ta-di_h264/1080p.m3u8
+
