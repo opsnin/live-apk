@@ -136,18 +136,17 @@ https://jhyap-tv.iamzanam.workers.dev/live-manifest.mpd
 # ─────────────────────────────────────────────────────────────
 # Nepal vs Uganda — CWC Qualifiers Playoff (helytv match_id cwc1 / FanCode 4251178)
 # Decrypted from api.helytv.com streams.json (AES passphrase "alZhFnbE5b").
-# Uses the SAME proxy the hely.pages.dev browser player uses — it fetches the
-# India-CDN master server-side (bypassing the in-mc-vod geo-block) and rewrites
-# the segment URLs, so it plays anywhere. If it 429-rate-limits, fall back to the
-# fallback proxy (asp1.lovable.app) or the direct Nepal CDN line below.
+# Direct Nepal CDN master index.m3u8 — plays in native players (OTT Navigator)
+# from Nepal. The lovable proxy only accepts the browser player's origin (403s
+# standalone players), so it is NOT used here — kept as a commented fallback.
 # Hash 6d0e32247a56446 rotates after match breaks — re-run refresh_fancode.py.
 # ─────────────────────────────────────────────────────────────
 #EXTINF:-1 tvg-id="Fancode@HD" group-title="Sports",Nepal vs Uganda (FanCode)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://hely.pages.dev/
 #EXTVLCOPT:http-origin=https://hely.pages.dev
-https://stream-through-spark.lovable.app/api/proxy?u=https%3A%2F%2Fin-mc-vod.fancode.com%2Fmumbai%2F4251178_english_hls_6d0e32247a56446_1ta-di_h264%2Findex.m3u8
+https://np-mc-vod.fancode.com/mumbai/4251178_english_hls_6d0e32247a56446_1ta-di_h264/index.m3u8
 
-# Fallback — direct Nepal CDN (works from Nepal without the proxy):
-# https://np-mc-vod.fancode.com/mumbai/4251178_english_hls_6d0e32247a56446_1ta-di_h264/index.m3u8
+# Browser-only fallback (proxy — 403s outside the hely player, may rate-limit):
+# https://stream-through-spark.lovable.app/api/proxy?u=https%3A%2F%2Fin-mc-vod.fancode.com%2Fmumbai%2F4251178_english_hls_6d0e32247a56446_1ta-di_h264%2Findex.m3u8
 
