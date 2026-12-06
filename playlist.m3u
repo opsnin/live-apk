@@ -133,7 +133,16 @@ https://jhyap-tv.iamzanam.workers.dev/live-manifest.mpd
 https://jhyap-tv.iamzanam.workers.dev/live-manifest.mpd
 
 
-#EXTINF:-1 tvg-id="Fancode@HD",FanCode FHD
-#EXTVLCOPT:http-user-agent=Mozilla/5.0
-https://np-mc-vod.fancode.com/mumbai/4251178_english_hls_6d0e32247a56446_1ta-di_h264/1080p.m3u8
+# ─────────────────────────────────────────────────────────────
+# Nepal vs Uganda — CWC Qualifiers Playoff (helytv match_id cwc1 / FanCode 4251178)
+# Decrypted from api.helytv.com streams.json (AES passphrase "alZhFnbE5b").
+# Use the MASTER index.m3u8 (not 1080p.m3u8) so the player can adapt bitrate —
+# locking to the 3.3 Mbps 1080p rung is what makes it "stop after a while".
+# India CDN (in-mc-vod) is geo-blocked here; Nepal CDN (np-mc-vod) works.
+# ─────────────────────────────────────────────────────────────
+#EXTINF:-1 tvg-id="Fancode@HD" group-title="Sports",Nepal vs Uganda (FanCode)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://hely.pages.dev/
+#EXTVLCOPT:http-origin=https://hely.pages.dev
+https://np-mc-vod.fancode.com/mumbai/4251178_english_hls_6d0e32247a56446_1ta-di_h264/index.m3u8
 
