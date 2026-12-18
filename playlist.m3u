@@ -145,4 +145,4 @@ https://jhyap-tv.iamzanam.workers.dev/live-manifest.mpd
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://hely.pages.dev/
 #EXTVLCOPT:http-origin=https://hely.pages.dev
-https://np-mc-vod.fancode.com/mumbai/4251196_english_hls_1802b67a2f67910_1ta-di_h264/1080p.m3u8
+https://np-mc-vod.fancode.com/mumbai/4251196_english_hls_1802b67a2f67910_1ta-di_h264/index.m3u8
