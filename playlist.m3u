@@ -145,8 +145,4 @@ https://jhyap-tv.iamzanam.workers.dev/live-manifest.mpd
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://hely.pages.dev/
 #EXTVLCOPT:http-origin=https://hely.pages.dev
-https://np-mc-vod.fancode.com/mumbai/4251178_english_hls_6d0e32247a56446_1ta-di_h264/index.m3u8
-
-# Browser-only fallback (proxy — 403s outside the hely player, may rate-limit):
-# https://stream-through-spark.lovable.app/api/proxy?u=https%3A%2F%2Fin-mc-vod.fancode.com%2Fmumbai%2F4251178_english_hls_6d0e32247a56446_1ta-di_h264%2Findex.m3u8
-
+https://np-mc-vod.fancode.com/mumbai/4251196_english_hls_1802b67a2f67910_1ta-di_h264/1080p.m3u8
